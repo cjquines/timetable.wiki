@@ -19,4 +19,6 @@ Once you’ve added all of that, you then need to identify *constraints*. These 
 - `SubjectTime` forbids a subject from being assigned a certain timeslot. (For example, no PE on Mondays, or Math should not be a first subject.)
 - `TeacherTime` forbids a teacher from being assigned a certain timeslot. (For example, Mr. Dela Cruz cannot teach from 3 PM on Tuesdays because he has a commitment at a certain University.)
 
-TODO: talk about timetable representation (times, slot IDs), hard vs. soft constraints, constraint specification, and actually generating schedules; talk about how things are stored internally
+All constraints consist of a *priority*. A priority less than or equal to 0 indicates that it is a *hard* constraint: it *must* be satisfied. All other constraints are *soft* constraints, which may or may not be satisfied. The higher the priority, the more important that constraint is. Each priority has a certain format needed to specify it which should be in the header file.
+
+TODO: maybe in the future talk about internal representation and write a tutorial. 
